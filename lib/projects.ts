@@ -398,13 +398,6 @@ function toPortfolioProject(project: GitHubProject): PortfolioProject {
   };
 }
 
-function isCuratedProject(project: GitHubProject): boolean {
-  return (
-    Boolean(curatedProjects[project.name.toLowerCase()]) ||
-    project.topics.some((topic) => topic.toLowerCase() === "portfolio-featured")
-  );
-}
-
 export async function getProjects(): Promise<ProjectCatalog> {
   const response = await fetch(projectsApiUrl, {
     next: { revalidate: 3600 },
@@ -436,7 +429,7 @@ export async function getProjects(): Promise<ProjectCatalog> {
     } catch (error) {
       console.error("Não foi possível consultar a lista completa do GitHub.", error);
       warning =
-        "A lista complementar do GitHub está indisponível; alguns projetos selecionados podem não aparecer.";
+        "A lista complementar do GitHub está indisponível; alguns projetos podem não aparecer.";
     }
 
     if (supplementalResponse && !supplementalResponse.ok) {
@@ -444,7 +437,7 @@ export async function getProjects(): Promise<ProjectCatalog> {
         `A consulta complementar do GitHub respondeu com status ${supplementalResponse.status}.`,
       );
       warning =
-        "A lista complementar do GitHub está indisponível; alguns projetos selecionados podem não aparecer.";
+        "A lista complementar do GitHub está indisponível; alguns projetos podem não aparecer.";
     } else if (supplementalResponse) {
       const supplementalPayload: unknown = await supplementalResponse.json();
       if (!Array.isArray(supplementalPayload)) {
@@ -466,8 +459,7 @@ export async function getProjects(): Promise<ProjectCatalog> {
       (project) =>
         !project.archived &&
         !project.fork &&
-        project.full_name.toLowerCase() !== "joaobatistajr/joaobatistajr" &&
-        isCuratedProject(project),
+        project.full_name.toLowerCase() !== "joaobatistajr/joaobatistajr",
     )
     .map(toPortfolioProject)
     .sort(

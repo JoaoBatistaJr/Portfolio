@@ -10,9 +10,11 @@ type ProjectFilter = "all" | ProjectCategory | "starred";
 export function ProjectsShowcase({
   locale,
   projects,
+  featuredProjects,
 }: {
   locale: Locale;
   projects: PortfolioProject[];
+  featuredProjects: PortfolioProject[];
 }) {
   const copy = messages[locale].projects;
   const [activeFilter, setActiveFilter] = useState<ProjectFilter>("all");
@@ -27,7 +29,9 @@ export function ProjectsShowcase({
     { id: "starred", label: copy.filters.starred },
   ];
 
-  const filteredProjects = projects.filter((project) => {
+  const projectsToFilter =
+    activeFilter === "all" && !normalizedQuery ? featuredProjects : projects;
+  const filteredProjects = projectsToFilter.filter((project) => {
     const matchesFilter =
       activeFilter === "all" ||
       (activeFilter === "starred"

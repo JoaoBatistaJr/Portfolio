@@ -37,12 +37,14 @@ export const metadata: Metadata = {
 };
 
 export default async function EnglishHomePage() {
+  let projects: PortfolioProject[] = [];
   let featuredProjects: PortfolioProject[] = [];
   let projectsWarning: string | undefined;
   let projectsError = false;
 
   try {
     const catalog = await getProjects();
+    projects = catalog.projects;
     featuredProjects = getHomeProjects(catalog.projects);
     projectsWarning = catalog.warning;
   } catch (error) {
@@ -53,7 +55,8 @@ export default async function EnglishHomePage() {
   return (
     <HomePageContent
       locale="en"
-      projects={featuredProjects}
+      projects={projects}
+      featuredProjects={featuredProjects}
       projectsError={projectsError}
       projectsWarning={projectsWarning}
     />

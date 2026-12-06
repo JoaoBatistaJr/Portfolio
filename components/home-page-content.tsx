@@ -9,11 +9,13 @@ import { siteUrl } from "@/lib/site";
 export function HomePageContent({
   locale,
   projects,
+  featuredProjects,
   projectsError,
   projectsWarning,
 }: {
   locale: Locale;
   projects: PortfolioProject[];
+  featuredProjects: PortfolioProject[];
   projectsError: boolean;
   projectsWarning?: string;
 }) {
@@ -160,7 +162,11 @@ export function HomePageContent({
               <p>{copy.projectLoadError}</p>
             </div>
           ) : projects.length > 0 ? (
-            <ProjectsShowcase locale={locale} projects={projects} />
+            <ProjectsShowcase
+              locale={locale}
+              projects={projects}
+              featuredProjects={featuredProjects}
+            />
           ) : (
             <div className="empty-state">
               <p>{copy.emptyProjects}</p>

@@ -28,15 +28,15 @@ Os projetos em destaque consomem a API
 busca os repositórios públicos do GitHub e mantém cache. Os dados são
 revalidados pelo Next.js a cada hora. Se a API retornar os 30 itens da paginação
 padrão, o servidor consulta também a API pública do GitHub com `per_page=100`
-para localizar os projetos selecionados. Se essa consulta complementar falhar,
+para completar o catálogo de projetos. Se essa consulta complementar falhar,
 a interface informa que a lista pode estar incompleta.
 
-Os seis cards da página inicial exibem projetos definidos em `lib/projects.ts`,
-com resumos, categorias e tecnologias revisados. A seção permite filtrar por
-site, game, trabalho profissional ou estrelas, além de buscar por nome,
-descrição e tecnologia. Para incluir um projeto na seleção, marque-o na
-curadoria ou use o tópico `portfolio-featured` no repositório. Categorias podem
-ser indicadas com estes tópicos:
+A visualização inicial mostra seis projetos definidos em `lib/projects.ts`,
+com resumos, categorias e tecnologias revisados. Ao selecionar uma categoria
+ou pesquisar, a seção consulta também os demais repositórios públicos elegíveis.
+É possível filtrar por site, game, trabalho profissional ou estrelas, além de
+buscar por nome, descrição e tecnologia. Categorias podem ser indicadas com
+estes tópicos:
 
 - `portfolio-site`
 - `portfolio-game`
