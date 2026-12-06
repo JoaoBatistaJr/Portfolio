@@ -669,14 +669,41 @@ input {
 
 .education-list {
   display: grid;
-  gap: var(--space-32);
+  gap: var(--space-16);
+}
+
+.education-item {
+  position: relative;
+  padding: var(--space-20) var(--space-24);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--surface) 78%, transparent),
+    color-mix(in srgb, var(--surface) 36%, transparent)
+  );
+}
+
+.education-item::before {
+  position: absolute;
+  top: var(--space-24);
+  right: var(--space-24);
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 45%, transparent);
+  content: "";
 }
 
 .education-item h3,
 .profile-technologies h3 {
   margin: 0;
+  padding-right: var(--space-16);
   font-size: 1.25rem;
   font-weight: 700;
+  line-height: 1.45;
 }
 
 .education-item p {
@@ -691,6 +718,14 @@ input {
 
 .profile-technologies h3 {
   margin-bottom: var(--space-24);
+}
+
+.profile-technologies {
+  align-self: start;
+  padding: var(--space-24);
+  border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
+  border-radius: 0.6rem;
+  background: color-mix(in srgb, var(--surface) 52%, transparent);
 }
 
 .technology-groups {

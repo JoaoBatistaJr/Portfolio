@@ -31,7 +31,7 @@ export function ProjectsShowcase({
 
   const projectsToFilter =
     activeFilter === "all" && !normalizedQuery ? featuredProjects : projects;
-  const filteredProjects = projectsToFilter.filter((project) => {
+  const matchingProjects = projectsToFilter.filter((project) => {
     const matchesFilter =
       activeFilter === "all" ||
       (activeFilter === "starred"
@@ -51,6 +51,9 @@ export function ProjectsShowcase({
 
     return matchesFilter && searchableText.includes(normalizedQuery);
   });
+  const filteredProjects = normalizedQuery
+    ? matchingProjects
+    : matchingProjects.slice(0, 6);
   const resultLabel =
     filteredProjects.length === 1 ? copy.resultSingular : copy.resultPlural;
 
