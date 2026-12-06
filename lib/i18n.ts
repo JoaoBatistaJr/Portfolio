@@ -34,6 +34,7 @@ export const messages = {
         web: "Web",
         games: "Games",
       },
+      contactEyebrow: "Vamos conversar",
       nextTitle: "Aberto a oportunidades em desenvolvimento de software",
     },
     projects: {
@@ -97,6 +98,7 @@ export const messages = {
         web: "Web",
         games: "Games",
       },
+      contactEyebrow: "Let's connect",
       nextTitle: "Open to software development opportunities",
     },
     projects: {

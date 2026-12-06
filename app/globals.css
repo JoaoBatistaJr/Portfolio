@@ -364,6 +364,15 @@ input {
   );
 }
 
+.profile-section {
+  padding-bottom: var(--space-48);
+}
+
+.contact-section {
+  padding-top: var(--space-40);
+  padding-bottom: var(--space-60);
+}
+
 .section-heading {
   display: flex;
   align-items: end;
@@ -702,18 +711,49 @@ input {
 }
 
 .contact-panel {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding-block: 2rem;
+  gap: var(--space-32);
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--border));
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(
+      ellipse at 92% 8%,
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 28rem
+    ),
+    linear-gradient(
+      115deg,
+      color-mix(in srgb, var(--surface) 88%, transparent),
+      color-mix(in srgb, var(--surface) 40%, transparent)
+    );
+  box-shadow: 0 18px 56px color-mix(in srgb, var(--accent) 7%, transparent);
+}
+
+.contact-panel__eyebrow {
+  margin: 0 0 var(--space-12);
+  color: var(--cyan);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .contact-panel h2 {
   margin: 0;
+  max-width: 46rem;
   font-size: clamp(1.45rem, 3vw, 2rem);
   font-weight: 500;
+  line-height: 1.35;
+}
+
+.contact-panel__button {
+  justify-self: end;
+  min-height: 3.2rem;
+  padding-inline: 1.1rem;
+  white-space: nowrap;
 }
 
 .site-footer {
@@ -808,6 +848,26 @@ input {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-32);
     margin-top: var(--space-24);
+  }
+
+  .profile-section {
+    padding-bottom: var(--space-32);
+  }
+
+  .contact-section {
+    padding-top: var(--space-24);
+    padding-bottom: var(--space-40);
+  }
+
+  .contact-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-24);
+    padding: var(--space-24);
+  }
+
+  .contact-panel__button {
+    justify-self: start;
+    white-space: normal;
   }
 
   .project-card__actions {

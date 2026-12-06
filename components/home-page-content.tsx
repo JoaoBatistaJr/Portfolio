@@ -24,6 +24,7 @@ export function HomePageContent({
   const language = locale === "en" ? "en" : "pt-BR";
   const contentId = `conteudo-${locale}`;
   const projectsHeadingId = `projects-heading-${locale}`;
+  const contactHeadingId = `contact-heading-${locale}`;
 
   return (
     <main id={contentId}>
@@ -182,14 +183,23 @@ export function HomePageContent({
 
       <ProfileSection locale={locale} />
 
-      <section className="section pt-0">
-        <div className="contact-panel mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <div>
-            <h2>{copy.nextTitle}</h2>
+      <section
+        className="section contact-section"
+        aria-labelledby={contactHeadingId}
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <div className="contact-panel">
+            <div className="contact-panel__copy">
+              <p className="contact-panel__eyebrow">{copy.contactEyebrow}</p>
+              <h2 id={contactHeadingId}>{copy.nextTitle}</h2>
+            </div>
+            <a
+              className="button-primary contact-panel__button"
+              href="mailto:joaob.dev@gmail.com"
+            >
+              joaob.dev@gmail.com <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <a className="button-primary" href="mailto:joaob.dev@gmail.com">
-            joaob.dev@gmail.com ↗
-          </a>
         </div>
       </section>
     </main>
