@@ -1,71 +1,78 @@
+# Portfólio
 
-<h1 align="center"> 📋 Portfólio </h1>
-<h3 align="center"> 🚀 Feito para mostrar meus projetos e habilidades como desenvolvedor.</h3>
+Portfólio pessoal de João Batista Júnior, migrado para Next.js com App Router,
+TypeScript e Tailwind CSS. A interface mantém a identidade escura, as cores e os
+detalhes do site original, com os projetos em destaque na página inicial.
 
-<p align="center">
- <a href="#tecnologias">Tecnologias</a> • 
- <a href="#licenc-a">Licença</a> • 
- <a href="#autor">Autor</a>
-</p>
+## Desenvolvimento
 
-##
+Requer Node.js 20.9 ou superior.
 
-<h4 align="center"><a href="https://juniorsantos.vercel.app" target="_blank">   🔗 Clique aqui para acessar o Portfólio.</a></h4>
+```bash
+npm install
+npm run dev
+```
 
-##
+Abra [http://localhost:3000](http://localhost:3000).
 
-![image](https://github.com/JoaoBatistaJr/Portifolio/assets/21210172/352967e3-d1d9-4ce0-b7d7-d7d48bc1a3fe)
-![image](https://github.com/JoaoBatistaJr/Portifolio/assets/21210172/025e054b-513f-4c6f-a972-cb93ccdcb8d5)
+## Idiomas
 
+A página em português fica em `/` e a versão em inglês em `/en`. O seletor no
+cabeçalho leva à página equivalente no outro idioma. As antigas URLs de projetos
+e “Sobre mim” redirecionam para a página inicial correspondente.
 
+## Projetos
 
+Os projetos em destaque consomem a API
+[Projetos-Portfolio](https://github.com/JoaoBatistaJr/Projetos-Portfolio), que
+busca os repositórios públicos do GitHub e mantém cache. Os dados são
+revalidados pelo Next.js a cada hora. Se a API retornar os 30 itens da paginação
+padrão, o servidor consulta também a API pública do GitHub com `per_page=100`
+para localizar os projetos selecionados. Se essa consulta complementar falhar,
+a interface informa que a lista pode estar incompleta.
 
+Os seis cards da página inicial exibem projetos definidos em `lib/projects.ts`,
+com resumos, categorias e tecnologias revisados. A seção permite filtrar por
+site, game, trabalho profissional ou estrelas, além de buscar por nome,
+descrição e tecnologia. Para incluir um projeto na seleção, marque-o na
+curadoria ou use o tópico `portfolio-featured` no repositório. Categorias podem
+ser indicadas com estes tópicos:
 
-##
+- `portfolio-site`
+- `portfolio-game`
+- `portfolio-professional`
 
-<h3 id="tecnologias">🛠 Tecnologias</h3>
-<p>As seguintes ferramentas foram usadas na construção do projeto:</p>
+Repositórios arquivados, forks e o README de perfil não são exibidos.
 
-- [HTML5](https://www.w3schools.com/html/)
-- [CSS3](https://www.w3schools.com/css/)
-- [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-- [SASS](https://sass-lang.com/documentation)
-- [Figma](https://www.figma.com)
+### Imagens dos cards
 
-##
+Para adicionar uma imagem, salve-a no repositório do projeto e inclua uma
+imagem Markdown no README, por exemplo:
 
-<h3 id="licenc-a">⚖️ Licença</h3>
+```md
+![Prévia do projeto](./assets/preview.webp)
+```
 
-![badge](https://img.shields.io/github/license/joaobatistajr/Portifolio?color=f&logo=MIT&logoColor=blue&style=for-the-badge)
+A primeira imagem Markdown ou tag `<img>` hospedada no próprio GitHub será
+usada no card. Imagens ausentes ou sem um endereço compatível mantêm o
+placeholder. A atualização pode levar até uma hora devido ao cache.
 
-##
+## Formação e tecnologias
 
-<h3 id="autor">📝 Autor</h3>
+A página inicial destaca a formação em Análise e Desenvolvimento de Sistemas,
+a formação front-end da Origamid e tecnologias utilizadas nos projetos.
 
+## SEO e descoberta
 
-<a href="https://github.com/JoaoBatistaJr">
- <img style="border-radius: 50%;" src="https://avatars3.githubusercontent.com/joaobatistajr" width="100px;" alt=""/>
- <br />
- <sub><b>João Batista Júnior</b></sub></a>
- 
-#
+O App Router gera `robots.txt`, `sitemap.xml` e uma imagem Open Graph. A página
+inicial inclui dados estruturados JSON-LD; `public/llms.txt` resume o conteúdo
+para ferramentas de IA. Configure `NEXT_PUBLIC_SITE_URL` com a URL canônica do
+deploy e `PROJECTS_API_URL` se for usar outra API; veja `.env.example`.
 
-👋🏻 Meus contatos!
+## Verificações
 
-<div aling="left">
-  <a href="https://www.instagram.com/joaob.dev/" alt="Instagram" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-ff3a5e?style=for-the-badge&logo=Instagram&logoColor=white"/>
-  </a>
-  <a href = "mailto:joaob.dev@gmail.com" alt="Email" target="_blank">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
- </a>
-  <a href="https://www.linkedin.com/in/jbjunior03/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
- </a> 
-</div>
-
-##
-	
-
-
-
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```

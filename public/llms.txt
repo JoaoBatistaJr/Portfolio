@@ -1,0 +1,33 @@
+# João Batista Júnior
+
+> Desenvolvedor de software com foco em front-end. Trabalho com React, Next.js e TypeScript na criação de interfaces e aplicações web; também desenvolvo jogos e protótipos.
+
+## Páginas
+
+- [Início](https://juniorsantos.vercel.app/): apresentação profissional, contato e projetos em destaque.
+- [English](https://juniorsantos.vercel.app/en): versão em inglês da página inicial.
+
+As antigas rotas `/projetos` e `/en/projects` redirecionam à seção de projetos da página inicial correspondente.
+
+## Formação e tecnologias
+
+- Análise e Desenvolvimento de Sistemas — Descomplica Faculdade Digital; curso concluído, colação de grau pendente.
+- Formação em front-end — Origamid; React, JavaScript, CSS, responsividade e UI Design.
+- Tecnologias utilizadas nos projetos: Next.js, React, TypeScript, JavaScript, Tailwind CSS, CSS, Prisma, Auth.js, Godot e GDScript.
+
+## Projetos em destaque
+
+- APAE São Rafael: site institucional e trabalho profissional.
+- Portfólio pessoal: aplicação Next.js com projetos selecionados e dados do GitHub.
+- ApoiaDev: protótipo de plataforma para apoio a criadores de conteúdo.
+- API Projetos-Portfolio: API Next.js para consultar repositórios do GitHub.
+- Dogs: aplicação React desenvolvida como projeto final do curso React Completo, da Origamid.
+- Threads of Mana: jogo em Godot com servidor dedicado e launcher.
+
+Os seis cards apresentam descrições, categorias, tecnologias usadas e links para código ou demonstração quando disponíveis. A seção inclui filtros por sites, games, projetos profissionais e estrelas, além de busca por nome, descrição e tecnologia.
+
+## Contato e perfis
+
+- E-mail: joaob.dev@gmail.com
+- GitHub: https://github.com/JoaoBatistaJr
+- LinkedIn: https://www.linkedin.com/in/jbjunior03/
