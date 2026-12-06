@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   authors: [{ name: "João Batista Júnior", url: siteUrl }],
   creator: "João Batista Júnior",
   publisher: "João Batista Júnior",
+  icons: {
+    icon: "/img/favicon.ico",
+  },
   keywords: [
     "João Batista Júnior",
     "software developer",
