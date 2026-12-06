@@ -721,7 +721,6 @@ input {
 }
 
 .profile-technologies {
-  align-self: start;
   padding: var(--space-24);
   border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
   border-radius: 0.6rem;
