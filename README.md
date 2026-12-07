@@ -47,15 +47,28 @@ Repositórios arquivados, forks e o README de perfil não são exibidos.
 ### Imagens dos cards
 
 Para adicionar uma imagem, salve-a no repositório do projeto e inclua uma
-imagem Markdown no README, por exemplo:
+imagem Markdown no README. A primeira imagem do documento será usada como capa,
+então coloque a prévia antes de badges ou outras imagens:
 
 ```md
 ![Prévia do projeto](./assets/preview.webp)
 ```
 
-A primeira imagem Markdown ou tag `<img>` hospedada no próprio GitHub será
-usada no card. Imagens ausentes ou sem um endereço compatível mantêm o
-placeholder. A atualização pode levar até uma hora devido ao cache.
+A imagem deve estar commitada no repositório ou hospedada em um endereço GitHub
+compatível. Prefira uma capa 16:9, como 1200 × 675 px. Imagens ausentes ou sem
+um endereço compatível mantêm o placeholder. A atualização pode levar até uma
+hora devido ao cache.
+
+Use o [modelo reutilizável de README](./README_TEMPLATE.md) como ponto de
+partida para documentar outros projetos. Para a listagem do portfólio, configure
+também a descrição, o link de demonstração e os tópicos em **About** no GitHub:
+
+- `portfolio-site`, `portfolio-game` ou `portfolio-professional` classifica o
+  projeto na categoria correspondente.
+- `portfolio-featured` marca o projeto como destaque.
+- A descrição do repositório é usada como resumo, e a linguagem principal é
+  usada como tecnologia, exceto nos projetos com dados revisados manualmente
+  em `lib/projects.ts`.
 
 ## Formação e tecnologias
 
