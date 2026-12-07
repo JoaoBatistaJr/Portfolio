@@ -3,8 +3,6 @@
 Portfólio pessoal de João Batista Júnior, com projetos e informações sobre
 minha trajetória como desenvolvedor.
 
-![Prévia do portfólio](./public/img/preview.png)
-
 ## Versões
 
 - **Original:** criada e desenvolvida 100% por João Batista Júnior.

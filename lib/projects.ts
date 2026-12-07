@@ -79,6 +79,7 @@ const curatedProjects: Record<string, ProjectCuration> = {
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     priority: 2,
     featured: true,
+    previewImage: "/opengraph-image",
   },
   "apoia-dev": {
     displayName: "ApoiaDev",
@@ -475,7 +476,7 @@ export async function getProjects(): Promise<ProjectCatalog> {
   const readmePreviewFailures: string[] = [];
   const projectsWithPreviews = await Promise.all(
     projects.map(async (project) => {
-      if (project.priority > 6) {
+      if (project.priority > 6 || project.previewImage) {
         return project;
       }
 
