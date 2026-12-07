@@ -70,8 +70,14 @@ export function HomePageContent({
           ],
         }}
       />
-      <section className="hero mx-auto w-full max-w-6xl px-5 sm:px-8">
-        <div className="hero-copy">
+      <section
+        id="home"
+        className="hero mx-auto w-full max-w-6xl px-5 sm:px-8"
+      >
+        <div
+          className="hero-copy fade-in-down"
+          style={{ animationDelay: "400ms" }}
+        >
           <h1 className="hero-title">
             {copy.titleLead}
             <br />
@@ -85,7 +91,10 @@ export function HomePageContent({
           </h1>
           <p className="hero-description">{copy.description}</p>
         </div>
-        <div className="hero-visual">
+        <div
+          className="hero-visual fade-in-down"
+          style={{ animationDelay: "800ms" }}
+        >
           <div className="hero-photo-frame">
             <Image
               src="/img/foto-perfil-cor.png"
@@ -153,26 +162,32 @@ export function HomePageContent({
       >
         <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
           <div className="section-heading">
-            <h2 className="section-title" id={projectsHeadingId}>
+            <h2
+              className="section-title fade-in-down"
+              id={projectsHeadingId}
+              style={{ animationDelay: "400ms" }}
+            >
               {copy.projectsTitle}
             </h2>
           </div>
 
-          {projectsError ? (
-            <div className="error-state">
-              <p>{copy.projectLoadError}</p>
-            </div>
-          ) : projects.length > 0 ? (
-            <ProjectsShowcase
-              locale={locale}
-              projects={projects}
-              featuredProjects={featuredProjects}
-            />
-          ) : (
-            <div className="empty-state">
-              <p>{copy.emptyProjects}</p>
-            </div>
-          )}
+          <div className="fade-in-down" style={{ animationDelay: "600ms" }}>
+            {projectsError ? (
+              <div className="error-state">
+                <p>{copy.projectLoadError}</p>
+              </div>
+            ) : projects.length > 0 ? (
+              <ProjectsShowcase
+                locale={locale}
+                projects={projects}
+                featuredProjects={featuredProjects}
+              />
+            ) : (
+              <div className="empty-state">
+                <p>{copy.emptyProjects}</p>
+              </div>
+            )}
+          </div>
           {projectsWarning && (
             <p className="source-warning" role="status">
               {copy.projectsWarning}
@@ -184,11 +199,15 @@ export function HomePageContent({
       <ProfileSection locale={locale} />
 
       <section
+        id="contact"
         className="section contact-section"
         aria-labelledby={contactHeadingId}
       >
         <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <div className="contact-panel">
+          <div
+            className="contact-panel fade-in-down"
+            style={{ animationDelay: "400ms" }}
+          >
             <div className="contact-panel__copy">
               <p className="contact-panel__eyebrow">{copy.contactEyebrow}</p>
               <h2 id={contactHeadingId}>{copy.nextTitle}</h2>

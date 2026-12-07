@@ -164,7 +164,7 @@ input {
   display: flex;
   min-height: 4.75rem;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 1.5rem;
 }
 
@@ -177,6 +177,125 @@ input {
 
 .brand-mark {
   color: var(--green);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+  margin-left: auto;
+}
+
+.site-nav a {
+  position: relative;
+  padding-block: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  transition: color 160ms ease;
+}
+
+.site-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  transform: scaleX(0);
+  transform-origin: right;
+  background: var(--accent);
+  content: "";
+  transition: transform 200ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--foreground);
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.site-header__actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.menu-toggle {
+  position: relative;
+  display: none;
+  width: 2.6rem;
+  height: 2.6rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+  background: var(--surface);
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.menu-toggle__icon,
+.menu-toggle__icon::before,
+.menu-toggle__icon::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.1rem;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition:
+    transform 160ms ease,
+    background 160ms ease;
+}
+
+.menu-toggle__icon {
+  transform: translate(-50%, -50%);
+}
+
+.menu-toggle__icon::before,
+.menu-toggle__icon::after {
+  content: "";
+}
+
+.menu-toggle__icon::before {
+  transform: translate(-50%, calc(-50% - 0.35rem));
+}
+
+.menu-toggle__icon::after {
+  transform: translate(-50%, calc(-50% + 0.35rem));
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle__icon {
+  background: transparent;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle__icon::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle__icon::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.fade-in-down {
+  animation: fade-in-down 800ms ease both;
+}
+
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -20px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .language-toggle {
@@ -354,6 +473,13 @@ input {
 
 .section {
   padding-block: var(--space-80);
+}
+
+.hero,
+#projects,
+#education,
+#contact {
+  scroll-margin-top: 5.5rem;
 }
 
 .section-muted {
@@ -832,12 +958,51 @@ input {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .site-header__inner {
     min-height: 4.2rem;
   }
 
+  .brand {
+    margin-right: auto;
+  }
 
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 1px);
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    margin-left: 0;
+    padding: var(--space-8) var(--space-20) var(--space-16);
+    border-bottom: 1px solid var(--border);
+    background: color-mix(in srgb, var(--background) 96%, transparent);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(12px);
+  }
+
+  .site-nav[data-open="true"] {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: var(--space-12) 0;
+    color: var(--foreground);
+    font-size: 1rem;
+  }
+
+  .site-nav a::after {
+    right: auto;
+    width: 2rem;
+  }
 
   .hero {
     display: flex;
@@ -919,6 +1084,7 @@ input {
   *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }

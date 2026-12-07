@@ -18,16 +18,24 @@ export function ProfileSection({ locale }: { locale: Locale }) {
 
   return (
     <section
+      id="education"
       className="section profile-section"
       aria-labelledby={sectionTitleId}
     >
       <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-        <h2 className="section-title" id={sectionTitleId}>
+        <h2
+          className="section-title fade-in-down"
+          id={sectionTitleId}
+          style={{ animationDelay: "400ms" }}
+        >
           {copy.educationTitle}
         </h2>
 
         <div className="profile-grid">
-          <div className="education-list">
+          <div
+            className="education-list fade-in-down"
+            style={{ animationDelay: "600ms" }}
+          >
             <article className="education-item">
               <h3>{copy.degreeTitle}</h3>
               <p className="education-item__provider">
@@ -44,7 +52,10 @@ export function ProfileSection({ locale }: { locale: Locale }) {
             </article>
           </div>
 
-          <div className="profile-technologies">
+          <div
+            className="profile-technologies fade-in-down"
+            style={{ animationDelay: "800ms" }}
+          >
             <h3>{copy.technologiesTitle}</h3>
             <div className="technology-groups">
               <div className="technology-group">
