@@ -1,4 +1,4 @@
-import { messages, type Locale } from "@/lib/i18n";
+import { messages, type Locale } from "@/lib/language";
 
 const webTechnologies = [
   "Next.js",
@@ -12,14 +12,14 @@ const webTechnologies = [
 ];
 const gameTechnologies = ["Godot", "GDScript"];
 
-export function ProfileSection({ locale }: { locale: Locale }) {
+export function EducationSection({ locale }: { locale: Locale }) {
   const copy = messages[locale].home;
   const sectionTitleId = `education-title-${locale}`;
 
   return (
     <section
       id="education"
-      className="section profile-section"
+      className="section education-section"
       aria-labelledby={sectionTitleId}
     >
       <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
@@ -31,7 +31,7 @@ export function ProfileSection({ locale }: { locale: Locale }) {
           {copy.educationTitle}
         </h2>
 
-        <div className="profile-grid">
+        <div className="education-grid">
           <div
             className="education-list fade-in-down"
             style={{ animationDelay: "600ms" }}
@@ -53,7 +53,7 @@ export function ProfileSection({ locale }: { locale: Locale }) {
           </div>
 
           <div
-            className="profile-technologies fade-in-down"
+            className="education-technologies fade-in-down"
             style={{ animationDelay: "800ms" }}
           >
             <h3>{copy.technologiesTitle}</h3>

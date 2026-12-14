@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ProjectCard } from "@/components/project-card";
-import { messages, type Locale } from "@/lib/i18n";
+import { messages, type Locale } from "@/lib/language";
 import type { ProjectCategory, PortfolioProject } from "@/lib/projects";
 
 type ProjectFilter = "all" | ProjectCategory | "starred";

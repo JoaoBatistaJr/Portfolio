@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { localeFromPath, messages } from "@/lib/i18n";
+import { localeFromPath, messages } from "@/lib/language";
 
 export function SkipLink() {
   const locale = localeFromPath(usePathname());

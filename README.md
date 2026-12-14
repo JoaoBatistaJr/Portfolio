@@ -14,6 +14,16 @@ minha trajetória como desenvolvedor.
 - **Original:** HTML, CSS, JavaScript e Sass
 - **Atual:** Next.js, React, TypeScript e Tailwind CSS
 
+## Organização
+
+- `app/`: rotas e layouts do Next.js para português e inglês.
+- `components/`: componentes separados por responsabilidade, como conteúdo inicial,
+  projetos e formação.
+- `lib/`: traduções e utilitários compartilhados.
+- `app/(pt)/links/`: página de links para redes sociais.
+- `portfolio-v1.0/`: versão antiga em HTML, CSS e JavaScript, mantida como arquivo
+  e não utilizada pela aplicação atual.
+
 ## Desenvolvedor
 
 [João Batista Júnior](https://github.com/JoaoBatistaJr)

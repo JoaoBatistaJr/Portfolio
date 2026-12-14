@@ -490,7 +490,7 @@ input {
   );
 }
 
-.profile-section {
+.education-section {
   padding-bottom: var(--space-48);
 }
 
@@ -786,7 +786,7 @@ input {
   color: var(--foreground);
 }
 
-.profile-grid {
+.education-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   gap: var(--space-48);
@@ -824,7 +824,7 @@ input {
 }
 
 .education-item h3,
-.profile-technologies h3 {
+.education-technologies h3 {
   margin: 0;
   padding-right: var(--space-16);
   font-size: 1.25rem;
@@ -842,11 +842,11 @@ input {
   color: var(--foreground);
 }
 
-.profile-technologies h3 {
+.education-technologies h3 {
   margin-bottom: var(--space-24);
 }
 
-.profile-technologies {
+.education-technologies {
   padding: var(--space-24);
   border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
   border-radius: 0.6rem;
@@ -1043,13 +1043,13 @@ input {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .profile-grid {
+  .education-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-32);
     margin-top: var(--space-24);
   }
 
-  .profile-section {
+  .education-section {
     padding-bottom: var(--space-32);
   }
 

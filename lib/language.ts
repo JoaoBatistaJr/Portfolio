@@ -31,7 +31,7 @@ export const messages = {
       educationTitle: "Formação",
       degreeTitle: "Análise e Desenvolvimento de Sistemas",
       degreeInstitution: "Descomplica Faculdade Digital",
-      degreeStatus: "Curso concluído; aguardo a colação de grau.",
+      degreeStatus: "Java, Spring Boot, SQL, Git e arquitetura de software.",
       frontendTrainingTitle: "Formação em front-end",
       frontendTrainingProvider: "Origamid",
       frontendTrainingDescription:

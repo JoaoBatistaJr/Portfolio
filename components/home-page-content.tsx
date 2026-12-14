@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { JsonLd } from "@/components/json-ld";
-import { ProfileSection } from "@/components/profile-section";
+import { EducationSection } from "@/components/education-section";
 import { ProjectsShowcase } from "@/components/projects-showcase";
-import { messages, pathForPage, type Locale } from "@/lib/i18n";
+import { messages, pathForPage, type Locale } from "@/lib/language";
 import type { PortfolioProject } from "@/lib/projects";
 import { siteUrl } from "@/lib/site";
 
@@ -196,7 +196,7 @@ export function HomePageContent({
         </div>
       </section>
 
-      <ProfileSection locale={locale} />
+      <EducationSection locale={locale} />
 
       <section
         id="contact"

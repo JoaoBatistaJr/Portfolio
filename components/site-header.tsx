@@ -8,7 +8,7 @@ import {
   messages,
   pathForPage,
   switchLocalePath,
-} from "@/lib/i18n";
+} from "@/lib/language";
 
 export function SiteHeader() {
   const pathname = usePathname();

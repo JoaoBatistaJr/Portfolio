@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { messages, type Locale } from "@/lib/i18n";
+import { messages, type Locale } from "@/lib/language";
 import type { PortfolioProject } from "@/lib/projects";
 
 export function ProjectCard({
