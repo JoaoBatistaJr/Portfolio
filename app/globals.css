@@ -466,6 +466,13 @@ input {
   padding: 0;
 }
 
+.hero-social-link:hover {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--border));
+  box-shadow:
+    0 0 5px color-mix(in srgb, var(--accent) 55%, transparent),
+    0 0 28px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
 .hero-social-link img {
   width: var(--space-40);
   height: var(--space-40);
