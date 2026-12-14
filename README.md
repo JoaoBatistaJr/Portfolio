@@ -1,6 +1,6 @@
 # Portfólio
 
-Portfólio pessoal de João Batista Júnior, com projetos e informações sobre
+Este é o meu Portfólio pessoal, com projetos e informações sobre
 minha trajetória como desenvolvedor.
 
 ## Versões
