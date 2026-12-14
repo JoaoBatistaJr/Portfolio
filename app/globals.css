@@ -464,6 +464,8 @@ input {
   width: 2.9rem;
   min-height: 2.9rem;
   padding: 0;
+  border-color: transparent;
+  background: transparent;
 }
 
 .hero-social-link:hover {
