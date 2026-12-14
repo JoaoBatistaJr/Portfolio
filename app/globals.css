@@ -461,24 +461,24 @@ input {
 }
 
 .hero-social-link {
-  width: 2.9rem;
-  min-height: 2.9rem;
+  width: var(--space-40);
+  height: var(--space-40);
+  min-height: var(--space-40);
   padding: 0;
-  border-color: transparent;
+  border: 0;
   background: transparent;
 }
 
 .hero-social-link:hover {
   transform: translateY(-3px);
-  border-color: transparent;
   box-shadow:
     0 0 5px color-mix(in srgb, var(--accent) 55%, transparent),
     0 0 28px color-mix(in srgb, var(--accent) 20%, transparent);
 }
 
 .hero-social-link img {
-  width: var(--space-40);
-  height: var(--space-40);
+  width: 100%;
+  height: 100%;
 }
 
 .section {
