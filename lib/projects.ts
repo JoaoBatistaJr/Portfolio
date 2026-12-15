@@ -79,7 +79,7 @@ const curatedProjects: Record<string, ProjectCuration> = {
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     priority: 2,
     featured: true,
-    previewImage: "/opengraph-image",
+    previewImage: "/assets/preview.webp",
   },
   "apoia-dev": {
     displayName: "ApoiaDev",
