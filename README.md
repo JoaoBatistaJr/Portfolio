@@ -1,29 +1,55 @@
 # Portfólio
 
-Este é o meu Portfólio pessoal, com projetos e informações sobre
-minha trajetória como desenvolvedor.
+> Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e trajetória como desenvolvedor.
+
+![Prévia do portfólio](./assets/preview.webp)
+
+## Sobre o projeto
+
+Este é meu portfólio pessoal, criado para reunir e apresentar meus projetos, experiências e informações sobre minha trajetória como desenvolvedor.
+
+O projeto passou por duas versões, acompanhando minha evolução no desenvolvimento web e a adoção de novas tecnologias e abordagens de desenvolvimento.
 
 ## Versões
 
-- **Original:** criada e desenvolvida 100% por João Batista Júnior.
-- **Atual:** reconstruída por João Batista Júnior com apoio do Copilot no
-  desenvolvimento.
+- **Versão original:** criada e desenvolvida integralmente por João Batista Júnior.
+- **Versão atual:** reconstruída por João Batista Júnior, com apoio do GitHub Copilot durante o desenvolvimento.
 
 ## Tecnologias
 
-- **Original:** HTML, CSS, JavaScript e Sass
-- **Atual:** Next.js, React, TypeScript e Tailwind CSS
+**Versão original**
+- HTML
+- CSS
+- JavaScript
+- Sass
 
-## Organização
+**Versão atual**
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
 
-- `app/`: rotas e layouts do Next.js para português e inglês.
-- `components/`: componentes separados por responsabilidade, como conteúdo inicial,
-  projetos e formação.
-- `lib/`: traduções e utilitários compartilhados.
-- `app/(pt)/links/`: página de links para redes sociais.
-- `portfolio-v1.0/`: versão antiga em HTML, CSS e JavaScript, mantida como arquivo
-  e não utilizada pela aplicação atual.
+## Organização do projeto
+
+```text
+app/
+  Rotas e layouts da aplicação em português e inglês.
+
+components/
+  Componentes organizados por responsabilidade.
+
+lib/
+  Traduções e utilitários compartilhados.
+
+app/(pt)/links/
+  Página de links para redes sociais.
+
+portfolio-v1.0/
+  Versão original do portfólio, mantida como arquivo.
+```
 
 ## Desenvolvedor
 
-[João Batista Júnior](https://github.com/JoaoBatistaJr)
+**João Batista Júnior**
+
+- [GitHub](https://github.com/JoaoBatistaJr)
