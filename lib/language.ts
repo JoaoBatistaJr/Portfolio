@@ -36,10 +36,11 @@ export const messages = {
       frontendTrainingProvider: "Origamid",
       frontendTrainingDescription:
         "React, JavaScript, CSS, responsividade e UI Design.",
-      technologiesTitle: "Tecnologias utilizadas",
+      technologiesTitle: "Conhecimentos",
       technologyGroups: {
         web: "Web",
         games: "Games",
+        skills: "Desenvolvimento",
       },
       contactEyebrow: "Vamos conversar",
       nextTitle: "Aberto a oportunidades em desenvolvimento de software",
@@ -107,10 +108,11 @@ export const messages = {
       frontendTrainingProvider: "Origamid",
       frontendTrainingDescription:
         "React, JavaScript, CSS, responsive design, and UI design.",
-      technologiesTitle: "Technologies used",
+      technologiesTitle: "Technical Skills",
       technologyGroups: {
         web: "Web",
         games: "Games",
+        skills: "Development"
       },
       contactEyebrow: "Let's connect",
       nextTitle: "Open to software development opportunities",

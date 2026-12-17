@@ -10,7 +10,23 @@ const webTechnologies = [
   "Prisma",
   "Auth.js",
 ];
-const gameTechnologies = ["Godot", "GDScript"];
+const gameTechnologies = [
+  "Godot",
+  "GDScript",
+  "Level Design",
+  "Game Design",
+  "2D Games",
+];
+
+const skillsTechnologies = [
+  "UI Design",
+  "Web Accessibility (WCAG)",
+  "API Integration",
+  "SOLID",
+  "Design Patterns",
+  "Kanban",
+  "Scrum",
+];
 
 export function EducationSection({ locale }: { locale: Locale }) {
   const copy = messages[locale].home;
@@ -72,6 +88,16 @@ export function EducationSection({ locale }: { locale: Locale }) {
                 <h4>{copy.technologyGroups.games}</h4>
                 <ul className="technology-tags">
                   {gameTechnologies.map((technology) => (
+                    <li className="technology-tag" key={technology}>
+                      {technology}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="technology-group">
+                <h4>{copy.technologyGroups.skills}</h4>
+                <ul className="technology-tags">
+                  {skillsTechnologies.map((technology) => (
                     <li className="technology-tag" key={technology}>
                       {technology}
                     </li>

@@ -45,7 +45,9 @@ export function SiteHeader() {
           href={pathForPage(locale, "home")}
           aria-label="João Batista Júnior"
         >
-          João Batista Júnior<span className="brand-mark">.</span>
+          <span className="brand-mark">{"{"}</span>
+          João Batista Júnior
+          <span className="brand-mark">{"/}"}</span>
         </Link>
 
         <nav
@@ -95,9 +97,7 @@ export function SiteHeader() {
             aria-controls="site-navigation"
             aria-expanded={isMenuOpen}
             aria-label={isMenuOpen ? copy.closeMenu : copy.openMenu}
-            onClick={() =>
-              setOpenMenuPathname(isMenuOpen ? null : pathname)
-            }
+            onClick={() => setOpenMenuPathname(isMenuOpen ? null : pathname)}
           >
             <span className="menu-toggle__icon" aria-hidden="true" />
           </button>

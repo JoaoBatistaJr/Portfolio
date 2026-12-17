@@ -25,12 +25,14 @@ export const metadata: Metadata = {
     description:
       "Software developer focused on front-end, React, Next.js, and TypeScript. Professional work and personal projects.",
     url: "/en",
+    images: ["/assets/preview.webp"],
   },
   twitter: {
     card: "summary_large_image",
     title: "João Batista Júnior | Software Developer",
     description:
       "Software developer focused on front-end, React, Next.js, and TypeScript.",
+    images: ["/assets/preview.webp"],
   },
 };
 
