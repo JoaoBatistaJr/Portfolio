@@ -38,14 +38,12 @@ export const metadata: Metadata = {
     title: "João Batista Júnior | Desenvolvedor de software",
     description:
       "Desenvolvedor de software com foco em front-end, React, Next.js e TypeScript. Projetos próprios e trabalho profissional.",
-    images: ["/opengraph-image"],
   },
   twitter: {
     card: "summary_large_image",
     title: "João Batista Júnior | Desenvolvedor de software",
     description:
       "Desenvolvedor de software com foco em front-end, React, Next.js e TypeScript.",
-    images: ["/opengraph-image"],
   },
   alternates: {
     canonical: "/",

@@ -37,14 +37,12 @@ export const metadata: Metadata = {
     title: "João Batista Júnior | Software Developer",
     description:
       "Software developer focused on front-end with React, Next.js, and TypeScript.",
-    images: ["/opengraph-image"],
   },
   twitter: {
     card: "summary_large_image",
     title: "João Batista Júnior | Software Developer",
     description:
       "Software developer focused on front-end with React, Next.js, and TypeScript.",
-    images: ["/opengraph-image"],
   },
   alternates: {
     canonical: "/en",
